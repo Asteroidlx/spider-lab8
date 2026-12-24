@@ -1,0 +1,11 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python task3_mode_compare.py
+[无头模式] headless=True
+  窗口： 无窗口，后台静默运行
+  页面标题： 百度一下，你就知道
+  当前URL： https://www.baidu.com/
+  耗时：2.16 秒
+[有头模式] headless=False
+  窗口： 显示 Chromium 浏览器窗口
+  页面标题： 百度一下，你就知道
+  当前URL： https://www.baidu.com/
+  耗时：3.02 秒

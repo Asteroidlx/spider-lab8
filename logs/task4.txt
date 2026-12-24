@@ -1,0 +1,8 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python task4_screenshot_info.py
+页面标题： 百度一下，你就知道
+当前URL： https://www.baidu.com/
+页面源码长度： 715609
+整页截图已保存：screenshots/baidu_full.png
+选择器 #chat-submit-button 命中数量： 0
+改用当前选择器 #ci-submit-button 命中数量： 1
+元素截图已保存：screenshots/baidu_btn.png

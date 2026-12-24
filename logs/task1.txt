@@ -1,0 +1,18 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python -m pip install playwright
+Requirement already satisfied: playwright in C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (1.61.0)
+Requirement already satisfied: pyee<14,>=13 in C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from playwright) (13.0.1)
+Requirement already satisfied: greenlet<4.0.0,>=3.1.1 in C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from playwright) (3.5.3)
+Requirement already satisfied: typing-extensions in C:\Users\19737\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from pyee<14,>=13->playwright) (4.15.0)
+
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python -m playwright install chromium
+
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python -m playwright --version
+Version 1.61.0
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python task1_env_check.py
+Python 版本： 3.14.4
+playwright 版本： 1.61.0
+Chromium 可执行文件： C:\Users\19737\AppData\Local\ms-playwright\chromium-1228\chrome-win64\chrome.exe
+Chromium 版本： 149.0.7827.55

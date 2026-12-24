@@ -1,0 +1,3 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python task2_open_page.py
+页面标题： 百度一下，你就知道
+当前URL： https://www.baidu.com/

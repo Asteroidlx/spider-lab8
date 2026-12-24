@@ -1,0 +1,8 @@
+PS C:\Users\19737\Desktop\工作区\spider_lab8> python task5_context_isolation.py
+ctx1 是否有 user: True
+ctx2 是否有 user: False
+ctx1 的 user 值: ['zhangsan']
+ctx2 的 user 值: []
+ctx1 Cookie 数量: 9 ； ctx2 Cookie 数量: 8
+ctx2 自己的匿名 Cookie（前几个）: ['BIDUPSID', 'PSTM', 'BAIDUID', 'BD_HOME', 'BD_UPN', 'BAIDUID_BFESS']
+结论：ctx1 写入的 user 没有泄漏到 ctx2，两个上下文隔离；ctx2 仍有百度自己写入的匿名 Cookie。
